@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="card">
+      <div class="browser-bar">localhost:5000/</div>
+      <h1>Book an appointment</h1>
+      <form id="appointmentForm">
+        <label for="patientName">Patient name</label>
+        <input id="patientName" value="Ravi Kumar" required>
+
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" value="9876543210" maxlength="10" required>
+
+        <label for="doctor">Doctor</label>
+        <select id="doctor">
+          <option>Dr. Anjali Rao (Cardiology)</option>
+          <option>Dr. Kiran Reddy (Dermatology)</option>
+          <option>Dr. Meera Shah (General Physician)</option>
+        </select>
+
+        <label for="slot">Time slot</label>
+        <select id="slot">
+          <option>15 Dec, 10:00 AM</option>
+          <option>15 Dec, 11:00 AM</option>
+          <option>15 Dec, 12:00 PM</option>
+          <option>16 Dec, 10:00 AM</option>
+          <option>16 Dec, 11:00 AM</option>
+        </select>
+
+        <button type="submit">Book appointment</button>
+      </form>
+    </section>
+
+    <section class="card results-card">
+      <div class="browser-bar">Output shown below the form</div>
+      <div id="results" aria-live="polite">
+        <p class="hint">Booking results will appear here.</p>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

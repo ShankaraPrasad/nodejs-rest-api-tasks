@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geethanjali Canteen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="card">
+      <div class="browser-bar">localhost:3000/</div>
+      <h1>Geethanjali canteen</h1>
+
+      <form id="orderForm">
+        <label for="studentName">Student name</label>
+        <input id="studentName" name="studentName" value="Ravi Kumar" required>
+
+        <div class="menu-heading"><span>Item</span><span>Qty</span></div>
+
+        <div class="menu-row">
+          <label for="biryani">Veg biryani ₹120</label>
+          <input id="biryani" type="number" min="0" max="50" value="2">
+        </div>
+        <div class="menu-row">
+          <label for="dosa">Masala dosa ₹60</label>
+          <input id="dosa" type="number" min="0" max="50" value="0">
+        </div>
+        <div class="menu-row">
+          <label for="tea">Tea ₹15</label>
+          <input id="tea" type="number" min="0" max="50" value="1">
+        </div>
+
+        <button type="submit">Generate bill</button>
+        <p id="error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="card result-card">
+      <div class="browser-bar">localhost:3000/bill</div>
+      <div id="billOutput" class="empty-state">Your bill will appear here.</div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
